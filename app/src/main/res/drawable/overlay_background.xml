@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Pill shape with fully rounded corners -->
+    <corners android:radius="24dp" />
+
+    <!-- Semi-transparent dark background (default) -->
+    <solid android:color="@color/overlay_dark_background" />
+
+    <!-- Optional: subtle shadow effect can be achieved via CardView elevation -->
+
+</shape>
